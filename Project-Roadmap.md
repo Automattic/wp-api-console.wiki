@@ -1,0 +1,7 @@
+ - [ ] Switch from `master` to `trunk` as main branch.
+
+## Build system
+
+ - [ ] Remove dependency on Node's `util` package, from `generate-function` from `is-my-json-valid`. This may involve exploring alternatives to `is-my-json-valid`.
+ - [ ] Figure out how to load `config.wpcom.json` without needing a `webpack` plugin.
+ - [ ] Update `react-scripts` and dependencies and remove custom build config script.
