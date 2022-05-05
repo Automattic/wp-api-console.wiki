@@ -9,3 +9,9 @@
 ## Contributions
 
  - [ ] Disable the CircleCI build that fails on every PR but doesn't do anything.
+
+## Improvements and new features
+ - [ ] Update React to a newer version
+ - [ ] Add a JSON diff viewer
+ - [ ] Refresh/resubmit previous api calls (refresh button)
+ - [ ] Click-to-edit previous API calls using the Query Builder grid system
