@@ -8,7 +8,7 @@
 
 ## Contributions
 
- - [ ] Disable the CircleCI build that fails on every PR but doesn't do anything.
+ - [x] Disable the CircleCI build that fails on every PR but doesn't do anything (or update it so tests will run)
 
 ## Improvements and new features
  - [ ] Update React to a newer version
